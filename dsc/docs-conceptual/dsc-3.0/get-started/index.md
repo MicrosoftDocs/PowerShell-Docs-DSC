@@ -2,7 +2,7 @@
 description: >-
   Learn how to use Microsoft's Desired State Configuration platform to manage the state of a
   machine as code.
-ms.date: 03/25/2025
+ms.date: 12/03/2026
 title: Get started with DSC
 ---
 
@@ -327,12 +327,9 @@ The configuration document specifies two resource instances at the top level:
   resources.
 
 The `WindowsPowerShell` adapter instance defines a single property, `resources`, as an array of
-resource instances. In this configuration, it defines two instances:
-
-- The first instance uses the `PSRepository` PSDSC resource from the **PowerShellGet** module to
-  make sure the PowerShell Gallery is available for use as a repository.
-- The second instance uses the `PSModule` PSDSC resource from the same module to make sure that the
-  **Microsoft.WinGet.Client** module is installed.
+resource instances. In this configuration, it defines one instance, which uses the `Environment`
+PSDSC resource from the **PSDesiredStateConfiguration** module to ensure that the `DSC_EXAMPLE`
+environment variable exists with the value `Set by DSC`.
 
 Open a terminal with elevated permissions. PSDSC resources in Windows PowerShell need to run as
 administrator. In the elevated terminal, change directory to the folder where you saved the
