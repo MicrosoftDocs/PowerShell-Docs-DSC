@@ -113,7 +113,7 @@ The `name` property of the adapted resource instance defines the short, human-re
 instance. The adapted instance name must be a non-empty string containing only letters, numbers,
 and spaces. This property should be unique within the adapter's `resources` array.
 
-> ![NOTE]
+> [!NOTE]
 > The adapter doesn't currently raise an error when you define two adapted instances with the same
 > name. In a future release, the adapter will be updated to emit a warning when adapted instances
 > share the same name. In the next major version of the adapter, name conflicts will raise an
@@ -161,7 +161,7 @@ when the adapter tries to execute.
 
 Each name for each property returns the filtered state. The property name isn't case  sensitive.
 
-[!NOTE]
+> [!NOTE]
 > The current WMI adapter doesn't warn or raise an error when an invalid property is passed.
 
 ```yaml
